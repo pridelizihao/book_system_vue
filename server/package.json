@@ -1,0 +1,21 @@
+{
+  "name": "booksystem-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "5.18.0",
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "morgan": "1.10.1",
+    "prisma": "5.18.0"
+  },
+  "packageManager": "pnpm@10.28.2"
+}
